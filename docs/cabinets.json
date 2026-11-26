@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "cabinets": [
+    {
+      "id": "general",
+      "title": "默认书柜"
+    },
+    {
+      "id": "5a59efb3-98f3-4cff-a836-1c9e9172f735",
+      "title": "XUEXI"
+    }
+  ],
+  "assignments": {
+    "page_p_53c38e71933543ce98198e17b3dcfc4d_5Yib5bu65LuT5bqT5LiO6L-e5o6lIEdpdEh1Yg": "5a59efb3-98f3-4cff-a836-1c9e9172f735"
+  }
+}
